@@ -1,11 +1,24 @@
-# Getting API class instance:
+### Getting API class instance:
 
 ```java
 NoDropAPI api = NoDropX.getAPI();
 ```
 
-# API class methods:
-
+### API class methods:
 Set no drop to item
 
-void setNoDrop(@NotNull ItemStack item, boolean isNoDrop);
+```java
+setNoDrop(@NotNull ItemStack item, boolean isNoDrop);
+```
+
+Check if item is no drop item
+
+```java
+isNoDrop(@NotNull ItemStack item);
+```
+
+Get no drop item stack
+
+```java
+ItemStack getNoDrop(@NotNull Material material, int amount);
+```
