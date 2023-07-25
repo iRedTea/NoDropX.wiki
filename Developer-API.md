@@ -1,4 +1,4 @@
-### Adding depencencies:
+### Adding depencencies
 Gradle
 
 ```groovy
@@ -28,13 +28,13 @@ Maven
 </dependency>
 ```
 
-### Getting API class instance:
+### Getting API class instance
 
 ```java
 NoDropAPI api = NoDropX.getAPI();
 ```
 
-### API class methods:
+### API class methods
 Set no drop to item
 
 ```java
@@ -53,7 +53,33 @@ Get no drop item stack
 ItemStack getNoDrop(@NotNull Material material, int amount);
 ```
 
-### Events:
+### Events
 [ChangeNoDropEvent.java](https://github.com/iRedTea/NoDropX/blob/main/src/main/java/me/redtea/nodropx/api/event/ChangeNoDropEvent.java) calls when no drop status of item changes<br>
 [NoDropItemDropOnDeathEvent.java](https://github.com/iRedTea/NoDropX/blob/main/src/main/java/me/redtea/nodropx/api/event/NoDropItemDropOnDeathEvent.java) calls when player dies with no drop item in inventory<br>
 [NoDropItemThrownEvent.java](https://github.com/iRedTea/NoDropX/blob/main/src/main/java/me/redtea/nodropx/api/event/NoDropItemThrownEvent.java) calls when player thrown out from inventory no drop item<br>
+
+### StorageManipulator methods
+
+Returns StorageManipulator of player
+
+```java
+api.getStorageManipulator(UUID);
+```
+
+Adds no drop item to player storage
+
+```java
+add(@NotNull ItemStack item);
+```
+
+Remove no drop item to player storage
+
+```java
+remove(@NotNull ItemStack item);
+```
+
+return items in storage
+
+```java
+all();
+```
