@@ -1,3 +1,33 @@
+### Adding depencencies:
+Gradle
+
+```groovy
+repositories {
+    maven { url 'https://jitpack.io' }
+}
+dependencies {
+    compileOnly 'com.github.iRedTea:NoDropX:VERSION'
+}
+
+```
+
+Maven
+
+```xml
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
+
+
+<dependency>
+    <groupId>com.github.iRedTea</groupId>
+    <artifactId>NoDropX</artifactId>
+    <version>VERSION</version>
+    <scope>provided</scope>
+</dependency>
+```
+
 ### Getting API class instance:
 
 ```java
