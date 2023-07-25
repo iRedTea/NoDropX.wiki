@@ -1,6 +1,6 @@
 ## Give
 
-`/nodropx give [PLAYER] [MATERIAL] (AMOUNT)` - Gives no drop item to player<br>
+`/nodropx give [PLAYER] [MATERIAL] (AMOUNT)` - Gives no drop item to player ([MATERIAL] supports ItemsAdder items)<br>
 Requires `nodropx.give` permission<br>
 Default amount is 1
 
@@ -13,7 +13,7 @@ Requires `nodropx.reload` permission
 Requires `nodropx.gui` permission (this permission is default)
 
 ## GiveStorage
-`/nodrop giveStorage [PLAYER] [MATERIAL] (AMOUNT)` - Gives nodrop item to the player's personal storage<br>
+`/nodrop giveStorage [PLAYER] [MATERIAL] (AMOUNT)` - Gives nodrop item to the player's personal storage ([MATERIAL] supports ItemsAdder items)<br>
 Requires `nodropx.giveStorage` permission
 
 ## ApplyHand
