@@ -52,3 +52,8 @@ Get no drop item stack
 ```java
 ItemStack getNoDrop(@NotNull Material material, int amount);
 ```
+
+### Events:
+[ChangeNoDropEvent.java](https://github.com/iRedTea/NoDropX/blob/main/src/main/java/me/redtea/nodropx/api/event/ChangeNoDropEvent.java) calls when no drop status of item changes
+[NoDropItemDropOnDeathEvent.java](https://github.com/iRedTea/NoDropX/blob/main/src/main/java/me/redtea/nodropx/api/event/NoDropItemDropOnDeathEvent.java) calls when player dies with no drop item in inventory
+[NoDropItemThrownEvent.java](https://github.com/iRedTea/NoDropX/blob/main/src/main/java/me/redtea/nodropx/api/event/NoDropItemThrownEvent.java) calls when player thrown out from inventory no drop item
