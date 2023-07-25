@@ -13,7 +13,7 @@ Requires `nodropx.reload` permission
 Requires `nodropx.gui` permission (this permission is default)
 
 ## GiveStorage
-`/nodrop giveStorage [PLAYER] [MATERIAL] (AMOUNT) - Gives nodrop item to the player's personal storage
+`/nodrop giveStorage [PLAYER] [MATERIAL] (AMOUNT)` - Gives nodrop item to the player's personal storage
 Requires `nodropx.giveStorage` permission
 
 ## ApplyHand
