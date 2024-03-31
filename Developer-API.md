@@ -60,7 +60,7 @@ getCapacitySlots(Material material);
 ```
 
 ### Events
-[ChangeNoDropEvent.java](https://github.com/iRedTea/NoDropX/blob/main/src/main/java/me/redtea/nodropx/api/event/ChangeNoDropEvent.java) calls when no drop status of item changes<br>
+[PlayerChangeNoDropEvent.java](https://github.com/iRedTea/NoDropX/blob/main/src/main/java/me/redtea/nodropx/api/event/PlayerChangeNoDropEvent.java) calls when no drop status of item changes by player<br>
 [NoDropItemDropOnDeathEvent.java](https://github.com/iRedTea/NoDropX/blob/main/src/main/java/me/redtea/nodropx/api/event/NoDropItemDropOnDeathEvent.java) calls when player dies with no drop item in inventory<br>
 [NoDropItemThrownEvent.java](https://github.com/iRedTea/NoDropX/blob/main/src/main/java/me/redtea/nodropx/api/event/NoDropItemThrownEvent.java) calls when player thrown out from inventory no drop item<br>
 
