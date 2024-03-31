@@ -19,3 +19,7 @@ Requires `nodropx.giveStorage` permission
 ## ApplyHand
 `/nodrop applyhand` - Set no drop to item in main hand<br>
 Requires `nodropx.applyhand` permission
+
+## GiveAllNoDrop
+`/nodrop giveallnodrop [PLAYER] [MATERIAL] (AMOUNT)` - Gives no drop item to player ([MATERIAL] supports ItemsAdder items)<br>
+Requires `nodropx.giveallnodrop` permission
