@@ -71,6 +71,12 @@ Check if item AllNoDrop
 isAllNoDrop(@NotNull ItemStack item);
 ```
 
+Get allnodrop item stack
+
+```java
+ItemStack getAllNoDrop(@NotNull Material material, int amount);
+```
+
 ### Events
 [PlayerChangeNoDropEvent.java](https://github.com/iRedTea/NoDropX/blob/main/src/main/java/me/redtea/nodropx/api/event/PlayerChangeNoDropEvent.java) calls when no drop status of item changes by player<br>
 [NoDropItemDropOnDeathEvent.java](https://github.com/iRedTea/NoDropX/blob/main/src/main/java/me/redtea/nodropx/api/event/NoDropItemDropOnDeathEvent.java) calls when player dies with no drop item in inventory<br>
