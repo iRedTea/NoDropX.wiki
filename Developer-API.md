@@ -59,6 +59,18 @@ Returns the slot numbers that no drop item with this material saves at death
 getCapacitySlots(Material material);
 ```
 
+Set AllNoDrop status to item
+
+```java
+setAllNoDrop(@NotNull ItemStack item, boolean isAllNoDrop);
+```
+
+Check if item AllNoDrop
+
+```java
+isAllNoDrop(@NotNull ItemStack item);
+```
+
 ### Events
 [PlayerChangeNoDropEvent.java](https://github.com/iRedTea/NoDropX/blob/main/src/main/java/me/redtea/nodropx/api/event/PlayerChangeNoDropEvent.java) calls when no drop status of item changes by player<br>
 [NoDropItemDropOnDeathEvent.java](https://github.com/iRedTea/NoDropX/blob/main/src/main/java/me/redtea/nodropx/api/event/NoDropItemDropOnDeathEvent.java) calls when player dies with no drop item in inventory<br>
