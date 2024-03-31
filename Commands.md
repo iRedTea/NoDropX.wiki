@@ -21,5 +21,5 @@ Requires `nodropx.giveStorage` permission
 Requires `nodropx.applyhand` permission
 
 ## GiveAllNoDrop
-`/nodrop giveallnodrop [PLAYER] [MATERIAL] (AMOUNT)` - Gives no drop item to player ([MATERIAL] supports ItemsAdder items)<br>
+`/nodrop giveallnodrop [PLAYER] [MATERIAL] (AMOUNT)` - Gives allnodrop item to player ([MATERIAL] supports ItemsAdder items)<br>
 Requires `nodropx.giveallnodrop` permission
