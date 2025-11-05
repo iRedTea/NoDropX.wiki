@@ -20,6 +20,14 @@ Requires `nodropx.giveStorage` permission
 `/nodrop applyhand` - Set no drop to item in main hand<br>
 Requires `nodropx.applyhand` permission
 
-## GiveAllNoDrop
-`/nodrop giveallnodrop [PLAYER] [MATERIAL] (AMOUNT)` - Gives allnodrop item to player ([MATERIAL] supports ItemsAdder items)<br>
-Requires `nodropx.giveallnodrop` permission
+## IgnoreConfirm
+`/nodrop ignoreConfirm` - Ignore confirm gui<br>
+Requires `nodropx.ignoreConfirm` permission
+
+## IgnoreConfirmTimed
+`/nodrop ignoreConfirmTimed [SECONDS]` - Timed ignore confirm gui<br>
+Requires `nodropx.ignoreConfirm.timed` permission
+
+## NoIgnoreConfirm
+`/nodrop noIgnoreConfirm` - drop ignore confirm setting<br>
+Requires `nodropx.noignoreConfirm` permission
