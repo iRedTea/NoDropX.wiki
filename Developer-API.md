@@ -6,7 +6,7 @@ repositories {
     maven { url 'https://jitpack.io' }
 }
 dependencies {
-    compileOnly 'com.github.iRedTea:NoDropX:VERSION'
+    compileOnly 'com.github.iRedTea:NoDropX:1.0.0-SNAPSHOT'
 }
 
 ```
